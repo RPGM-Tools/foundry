@@ -3,3 +3,6 @@ packages:
 
 onlyBuiltDependencies:
     - '@league-of-foundry-developers/foundry-vtt-types'
+
+overrides:
+    ws: '>=8.23.1'
